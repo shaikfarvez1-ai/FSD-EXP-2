@@ -1,0 +1,10 @@
+node_modules/
+outputs/
+.env
+*.log
+package-lock.json
+npm-debug.log*
+.vscode/
+/.idea/
+Thumbs.db
+desktop.ini
